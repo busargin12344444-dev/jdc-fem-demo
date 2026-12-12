@@ -2,7 +2,7 @@
 const SCOPE=self.registration.scope;
 // Keep scoped caches outside the legacy workers' origin-wide cleanup prefix.
 const PREFIX='jdc-fem-mobile:scope:'+encodeURIComponent(SCOPE)+':';
-const CACHE=PREFIX+'a0db97e46abf9fbe9841';
+const CACHE=PREFIX+'9caa58e7786402b0da89';
 const files=['./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png','./pwa.js'];
 const urls=files.map(p=>new URL(p,SCOPE).href);
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(urls.map(url=>new Request(url,{cache:'reload'}))))));
