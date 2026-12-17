@@ -1,7 +1,7 @@
 # JDC FEM — public alpha
 
-Browser-only demonstration of JDC FEM 0.9.130-dev. Experimental engineering software. Results require independent engineering verification. The public package contains six static PWA files. Browser JavaScript is inspectable.
+Browser-only demonstration of JDC FEM 0.9.131-dev. Experimental engineering software. Results require independent engineering verification. The public package contains six static PWA files. Browser JavaScript is inspectable.
 
-Source commit af4a477faf758e0c5e75bf316b31a01479b8a934. Local build 0.9.130-dev-snapshot-a4e175dc1945. GitHub Actions run 50009115468 passed.
+Source commit 9914f9681b353b2c68ac4ae1423bb003949191bb. Local build 0.9.131-dev-snapshot-0d9b6f79fb35. GitHub Actions run 50015086170 passed.
 
-SHA-256 of index.html is `0554c89244e22dc341ed3172c1b727b66d645128b7ad0ceef8ea75d6cd1d66ce`.
+SHA-256 of index.html is `ef990e5694373d31c0d2f661773e144c7bc93e8265d4284feba1b4e261870f0b`.
